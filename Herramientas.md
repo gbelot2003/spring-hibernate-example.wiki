@@ -5,7 +5,7 @@
 * El IDE de tu preferencia. 
 * A diferencia del video, integre el plugin para Tomcat7 de maven como plugin, así que no necesitas tener tomcat instalado en el ordenador, solo configura la salida para correr la aplicación ;).
 
-*** Agregamos un .gitignore para que la subida al repositorio no sea imposible***
+**Agregamos un .gitignore para que la subida al repositorio no sea imposible**
 
 
 
