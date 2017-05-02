@@ -5,6 +5,6 @@
 * El IDE de tu preferencia. 
 * A diferencia del video, integre el plugin para Tomcat7 de maven como plugin, así que no necesitas tener tomcat instalado en el ordenador, solo configura la salida para correr la aplicación ;).
 
-Este repo es para fines puramente didácticos, pero si te sirve puedes usarlo.
+
 
  
